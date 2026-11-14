@@ -12,8 +12,9 @@ void matrix(const vector<vector<int>>& mat)
                 {
                     cout<<mat[i][j]<<" ";
                 }
+            cout<<"\n";
         }
-    cout<<"\n";
+    
 }
 
 int main() {
