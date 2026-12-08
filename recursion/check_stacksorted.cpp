@@ -20,11 +20,11 @@ int main()
    bool answer=sorted(0,s);
    if (answer==0)
    {
-    cout<<"not sorted";
+     cout<<"not sorted";
    }
    else
    {
-    cout<<"sorted";
+     cout<<"sorted";
    }
    return 0;
 }
