@@ -4,7 +4,6 @@
 using namespace std;
 int count(vector<int>& a, int k, int th)
 {
-    
     int c=0;
     int sum=0;
     
