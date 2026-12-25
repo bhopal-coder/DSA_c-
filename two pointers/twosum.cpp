@@ -23,6 +23,7 @@ vector<int> sum(vector<int>& a, int target)
         else
         {
             left++;
+            
         }
     }
     return newa;
